@@ -1,0 +1,8 @@
+*.keystore
+local.properties
+.gradle/
+manual/work/
+manual/deps/
+dist/
+*.apk
+*.idsig
